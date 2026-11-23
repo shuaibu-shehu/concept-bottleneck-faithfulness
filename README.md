@@ -1,8 +1,7 @@
 # A Concept Bottleneck Is Only as Faithful as Its Concepts
 
 Code for the ML4H 2026 paper *A Concept Bottleneck Is Only as Faithful as Its Concepts:
-Auditing Explanation Faithfulness in Dermatology AI Across Skin Tones* (Shehu, Safiya, Ye and
-Qudus, PMLR 346).
+Auditing Explanation Faithfulness in Dermatology AI Across Skin Tones* (PMLR 346).
 
 A frozen DermLIP encoder feeds a concept layer, which feeds a small malignancy head. The code
 measures whether the head uses each concept in its clinical direction (monotonicity), whether
