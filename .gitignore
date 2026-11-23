@@ -9,7 +9,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
-/claude-deepseek.sh
 # Editors and operating systems
 .vscode/
 .idea/
